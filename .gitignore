@@ -1,0 +1,22 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+*.swp
+*.swp.p
+*.bak
+*.pre-boundary
+
+# Office lock files
+.~lock.*#
+.~*
+~$*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets / local config
+.env
